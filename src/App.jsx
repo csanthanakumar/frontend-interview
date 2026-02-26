@@ -1,19 +1,13 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
-
-function Home() {
-  return <h1>Home Page</h1>;
-}
-
-function About() {
-  return <h1>About Page</h1>;
-}
+import Login from "./steps/Login";
+import './app.css'
 
 export default function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter className="container">
       <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path="/about" element={<About />} />
+        <Route path="/" element={<Login />} />
+
       </Routes>
     </BrowserRouter>
   );
